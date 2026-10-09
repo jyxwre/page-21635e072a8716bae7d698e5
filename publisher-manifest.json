@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "27e6861f1f65195317619ec5",
+  "owner": "jyxwre",
+  "repo": "page-21635e072a8716bae7d698e5",
+  "title": "clashmi安卓",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "21635e072a8716bae7d698e5",
+      "a": "clashmi安卓",
+      "b": "",
+      "entity": "clashmi安卓",
+      "brand": "clashmi安卓",
+      "separator": "",
+      "path": "index.html",
+      "hash": "9ddf0e193285e36f7a8b1c49c3fdef7f2d6896512af9199a6f350c769df5fc5a",
+      "content": {
+        "keyword1": "clashmi安卓",
+        "keyword2": "",
+        "primary_entity": "clashmi安卓",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "clashmi安卓提供安全稳定的VPN加速器客户端下载服务，安卓Clash工具支持多种流量套餐，解锁流媒体，IPLC专线优化，7x24优先支持。",
+          "AI_DESCRIPTION": "clashmi安卓提供安全稳定的VPN加速器客户端下载服务，安卓Clash工具支持多种流量套餐，解锁流媒体，IPLC专线优化，7x24优先支持。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n\n\n\n\n<style>\nbody{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#333;background:#f8f4f0;margin:0;padding:0}\nheader{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.1);position:sticky;top:0;z-index:10}\nnav{max-width:1200px;margin:0 auto;padding:1rem;display:flex;justify-content:space-between;align-items:center}\n.logo{font-size:1.8rem;font-weight:bold;color:#ff6b6b}\n.nav-links a{margin-left:2rem;text-decoration:none;color:#333}\n.hero{background:linear-gradient(to right,#fff,#f8f4f0);padding:4rem 0;text-align:center}\n.hero h1{font-size:3rem;margin-bottom:1rem}\n.hero p{font-size:1.2rem;max-width:600px;margin:0 auto 2rem}\n.cta{background:#ff6b6b;color:#fff;padding:.8rem 2rem;border-radius:50px;text-decoration:none;font-weight:bold;display:inline-block}\n.section{max-width:1200px;margin:0 auto;padding:3rem 1rem}\n.left-right{display:flex;gap:3rem;align-items:center}\n.left-right .text{flex:1}\n.left-right .features{flex:1;background:#fff;padding:2rem;border-radius:12px;box-shadow:0 4px 15px rgba(255,107,107,.1)}\n.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}\n.plan{background:#fff;border-radius:12px;padding:2rem;box-shadow:0 4px 15px rgba(0,0,0,.05);transition:transform .3s}\n.plan:hover{transform:translateY(-5px)}\n.plan.featured{border:2px solid #ff6b6b;position:relative}\n.plan.featured::before{content:\"推荐\";position:absolute;top:-12px;right:20px;background:#ff6b6b;color:#fff;padding:4px 12px;border-radius:20px;font-size:.8rem}\n.faq{background:#fff;border-radius:12px;padding:2rem}\ndetails{margin-bottom:1rem}\nsummary{font-weight:bold;cursor:pointer;color:#ff6b6b}\nfooter{background:#333;color:#ccc;padding:2rem 0;text-align:center}\n@media (max-width:768px){.hero h1{font-size:2.5rem}.left-right{flex-direction:column}.plans{grid-template-columns:1fr}}\n</style>\n\n\n<header>\n<nav>\n<div class=\"logo\">clashmi安卓</div>\n<div class=\"nav-links\">\n<a href=\"#plans\">套餐</a>\n<a href=\"#faq\">FAQ</a>\n<a href=\"#download\">下载</a>\n</div>\n</nav>\n</header>\n<main>\n<section class=\"hero\">\n<h1>clashmi安卓</h1>\n<p>安卓优质VPN加速器，稳定节点，客户端下载即刻使用</p>\n<a href=\"#download\" class=\"cta\">立即下载客户端</a>\n</section>\n<section class=\"section left-right\">\n<div class=\"text\">\n<h2>品牌简介</h2>\n<p>clashmi安卓是专为安卓用户设计的Clash VPN加速工具，提供安全稳定的网络加速服务。无论是日常浏览还是流媒体解锁，都能为您带来流畅体验。</p>\n<p>我们专注提供高质量节点池，支持IPLC专线，优化游戏加速和视频观看。</p>\n</div>\n<div class=\"features\">\n<h3>核心优势</h3>\n<ul>\n<li>每月100GB+极速流量</li>\n<li>多设备在线支持</li>\n<li>全节点流媒体解锁</li>\n<li>7x24优先支持</li>\n</ul>\n</div>\n</section>\n<section class=\"section\">\n<h2>使用场景</h2>\n<p>clashmi安卓适用于以下场景：</p>\n<ul>\n<li>游戏加速：优化路由，降低延迟</li>\n<li>视频解锁：支持Netflix、Disney+、YouTube等主流平台</li>\n<li>科学上网：绕过网络限制</li>\n<li>远程办公：稳定连接</li>\n</ul>\n</section>\n<section class=\"section left-right\">\n<div class=\"text\">\n<h2>操作指南</h2>\n<ol>\n<li>访问官网下载安卓客户端</li>\n<li>选择合适的流量套餐</li>\n<li>订阅后获取节点配置</li>\n<li>在Clash客户端中导入配置并连接</li>\n<li>享受高速加速</li>\n</ol>\n</div>\n<div class=\"features\">\n<h3>下载说明</h3>\n<p>点击下方按钮下载官方客户端，简单安装后即可使用。</p>\n<a href=\"#download\" class=\"cta\">立即获取下载</a>\n</div>\n</section>\n<section class=\"section\" id=\"plans\">\n<h2>流量套餐</h2>\n<div class=\"plans\">\n<div class=\"plan\">\n<h3>基础版</h3>\n<p class=\"price\">¥15/月 <span>或 ¥150/年</span></p>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n<a href=\"#download\" class=\"cta\">选择基础版</a>\n</div>\n<div class=\"plan featured\">\n<h3>旗舰版</h3>\n<p class=\"price\">¥35/月 <span>或 ¥350/年</span></p>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7x24 优先工单支持</li>\n</ul>\n<a href=\"#download\" class=\"cta\">推荐购买</a>\n</div>\n<div class=\"plan\">\n<h3>团队版</h3>\n<p class=\"price\">¥85/月 <span>或 ¥850/年</span></p>\n<ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n<a href=\"#download\" class=\"cta\">选择团队版</a>\n</div>\n</div>\n</section>\n<section class=\"section\" id=\"faq\">\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details>\n<summary>什么是clashmi安卓？</summary>\nclashmi安卓是一款专为安卓设备开发的Clash VPN加速客户端，提供稳定高速的网络加速服务，帮助用户解锁被屏蔽内容并获得优质上网体验。\n</details>\n<details>\n<summary>如何下载客户端？</summary>\n您可以点击页面上的“立即下载”按钮，跳转到官方下载页面获取最新版本的安卓客户端。安装后按照提示进行配置即可使用。\n</details>\n<details>\n<summary>支持多少台设备同时在线？</summary>\n基础版支持3台，旗舰版支持5台，团队版支持20台，满足不同需求。\n</details>\n<details>\n<summary>能解锁Netflix和Disney+吗？</summary>\n旗舰版及以上套餐支持全节点原生流媒体解锁，包括Netflix、Disney+、YouTube等主流平台。\n</details>\n<details>\n<summary>节点质量如何保证？</summary>\n我们提供IPLC专线节点，游戏加速优化，7x24监控，确保高稳定性与低延迟。\n</details>\n<details>\n<summary>售后服务如何？</summary>\n提供7x24优先工单支持，问题可直接联系客服获得快速解决。\n</details>\n</div>\n</section>\n<section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n<footer>\n<p>© 2024 clashmi安卓. 所有权利保留。</p>\n<p>官网下载 | <a href=\"#plans\">套餐详情</a> | <a href=\"#faq\">常见问题</a></p>\n</footer>\n\n",
+          "hash": "d3499f0e8f4921eddccab5e0005c8717ebd783ee9945e38d81bf789198d6d118",
+          "seo": {
+            "title": "clashmi安卓 | 优质VPN加速器 客户端下载 机场订阅",
+            "keywords": "clashmi安卓, vpn加速器, clash客户端, 安卓下载, 机场订阅, 流量套餐",
+            "description": "clashmi安卓提供安全稳定的VPN加速器客户端下载服务，安卓Clash工具支持多种流量套餐，解锁流媒体，IPLC专线优化，7x24优先支持。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rkcujx.cn",
+    "host": "p-67f38db43d.rkcujx.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "7aa6c80520547f3380cccf9c0f34c15bf79412ffcb2f912502a76537489735e3",
+    "sitemap.xml": "31ce20eb9ff8015d6745593ffb33e63fa8f89dba9a1523fa77e2da70aee7227f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "988d43f24077f4938714e026ebd0a334327f740ac80edf82afe0f37454a8f4b2",
+    "robots.txt": "2c821b37d596f7b5151d7c67ed5eaa8dd211a4cfa02b0c7c8efe3fdcd5724c30",
+    "281121f1465011de3dc38725129127cc.txt": "0695e0fd33d0805a039ac58f7465a3f349e689fb038dcdd7072a31d521ab08ea"
+  },
+  "revision": "5db3a07282c7639cdd6a48a2228684e0c2be2359777d34255e5bad96cd4b2cc8"
+}
